@@ -62,7 +62,6 @@ public class MainActivity extends AppCompatActivity {
 
             cityInput.setText("");
 
-            // Hide again
             cityInput.setVisibility(View.GONE);
             confirmButton.setVisibility(View.GONE);
         });

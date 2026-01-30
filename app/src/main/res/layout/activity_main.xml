@@ -36,7 +36,6 @@
         app:layout_constraintTop_toBottomOf="@id/add_city_button"
         app:layout_constraintBottom_toTopOf="@id/city_input"/>
 
-    <!-- Input area at bottom (hidden initially) -->
     <EditText
         android:id="@+id/city_input"
         android:layout_width="0dp"
